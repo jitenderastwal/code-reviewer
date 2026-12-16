@@ -22,7 +22,7 @@ import { HeroDemo } from "@/features/landing/components/hero-demo";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "ChaiCodeAIReview — reviews that understand your whole codebase",
+  title: "Buildora AI — reviews that understand your whole codebase",
   description:
     "Connect your repository once. Every pull request is reviewed with your indexed codebase in context, then posted as a structured comment your team can act on.",
 };
@@ -448,7 +448,7 @@ function SiteHeader() {
             />
           </span>
           <span className="text-[13px] font-medium tracking-tight">
-            ChaiCodeAIReview
+            Buildora AI
           </span>
           <span className="hidden border border-border px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.12em] text-muted-foreground sm:inline">
             beta
@@ -492,7 +492,7 @@ function SiteFooter() {
               <Image src="/logo2.svg" alt="" width={24} height={24} className="object-contain" />
             </span>
             <span className="text-[13px] font-medium tracking-tight">
-              ChaiCodeAIReview
+              Buildora AI
             </span>
           </div>
           <p className="mt-3 max-w-xs text-[11px] leading-5 text-muted-foreground">
@@ -514,7 +514,7 @@ function SiteFooter() {
       </div>
       <div className="border-t border-border">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-1.5 px-5 py-4 font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <span>© {new Date().getFullYear()} ChaiCodeAIReview</span>
+          <span>© {new Date().getFullYear()} Buildora AI</span>
           <span>Next.js · Inngest · Pinecone</span>
         </div>
       </div>

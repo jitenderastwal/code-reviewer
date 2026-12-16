@@ -30,6 +30,30 @@ export type GithubInstallationStatus = {
   installedAt: string | null;
 };
 
+/** Review lifecycle of a pull request received from the GitHub webhook. */
+export type PullRequestStatus =
+  | "pending"
+  | "processing"
+  | "reviewed"
+  | "rate_limited";
+
+/**
+ * A pull request row displayed in the Pull requests table.
+ * `reviewComment` is the AI-generated markdown once the reviewer finishes.
+ */
+export type DashboardPullRequest = {
+  id: string;
+  repoFullName: string;
+  prNumber: number;
+  title: string;
+  authorLogin: string | null;
+  baseBranch: string;
+  status: PullRequestStatus;
+  reviewComment: string | null;
+  reviewedAt: string | null;
+  updatedAt: string;
+};
+
 /** The two billing tiers available in the app. */
 export type SubscriptionPlan = "free" | "pro";
 
